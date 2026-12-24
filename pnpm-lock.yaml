@@ -8,9 +8,6 @@ importers:
 
   .:
     dependencies:
-      '@stardustlc/dsh-updates':
-        specifier: 0.2.12
-        version: 0.2.12
       fflate:
         specifier: 0.8.3
         version: 0.8.3
@@ -33,10 +30,6 @@ importers:
 
 packages:
 
-  '@stardustlc/dsh-updates@0.2.12':
-    resolution: {integrity: sha512-5UJi1ePqStS0ag0jMnR/l4Yc6od7iehJTLtjykfkIDFZb+/QQcjKcObw5LoQID4iv9mJoqOE4v93xC1yxPKJnQ==}
-    engines: {node: ^22.19.0 || >=24.0.0}
-
   '@types/node@24.13.3':
     resolution: {integrity: sha512-Dh8vAsV36ig5wa9OX4pXvMc9D3Veibfw2wix0CUwYODLD8nkj9UsLjASr49nPg+2eKzxhBV+v7L8pXvT4e639Q==}
 
@@ -45,11 +38,6 @@ packages:
 
   '@types/retry@0.12.5':
     resolution: {integrity: sha512-3xSjTp3v03X/lSQLkczaN9UIEwJMoMCA1+Nb5HfbJEQWogdeQIyVtTvxPXDQjZ5zws8rFQfVfRdz03ARihPJgw==}
-
-  acorn@8.15.0:
-    resolution: {integrity: sha512-NZyJarBfL7nWwIq+FDL6Zp/yHEhePMNnnJ0y3qfieCrmNvYct8uvtiV41UvlSe6apAfk0fY1FbWx+NwfmpvtTg==}
-    engines: {node: '>=0.4.0'}
-    hasBin: true
 
   fflate@0.8.3:
     resolution: {integrity: sha512-tbZNuJrLwGUp3zshBtdy4W+ORxZuIh8a5ilyIEQDC5rY1f3U20JMry0Ll3WBzU58EZKsEuJFXhb5gwv8CsPvgA==}
@@ -63,11 +51,6 @@ packages:
   retry@0.12.0:
     resolution: {integrity: sha512-9LkiTwjUh6rT555DtE9rTX+BKByPfrMzEAtnlEtdEwr3Nkffwiihqe2bWADg+OQRjt9gl6ICdmB/ZFDCGAtSow==}
     engines: {node: '>= 4'}
-
-  semver@7.8.5:
-    resolution: {integrity: sha512-Y7/KDsb8LjooZpwaqGyulO6DQlksgCncchHGk+sZIY4SBvUocMBEFH5Ur1fI4dV+Jvl0w6cjvucaIi40puRioA==}
-    engines: {node: '>=10'}
-    hasBin: true
 
   signal-exit@3.0.7:
     resolution: {integrity: sha512-wnD2ZE+l+SPC/uoS0vXeE9L1+0wuaMqKlfz9AMUo38JsyLSBWSFcHR1Rri62LZc12vLr1gb3jl7iwQhgwpAbGQ==}
@@ -87,12 +70,6 @@ packages:
 
 snapshots:
 
-  '@stardustlc/dsh-updates@0.2.12':
-    dependencies:
-      acorn: 8.15.0
-      proper-lockfile: 4.1.2
-      semver: 7.8.5
-
   '@types/node@24.13.3':
     dependencies:
       undici-types: 7.18.2
@@ -102,8 +79,6 @@ snapshots:
       '@types/retry': 0.12.5
 
   '@types/retry@0.12.5': {}
-
-  acorn@8.15.0: {}
 
   fflate@0.8.3: {}
 
@@ -116,8 +91,6 @@ snapshots:
       signal-exit: 3.0.7
 
   retry@0.12.0: {}
-
-  semver@7.8.5: {}
 
   signal-exit@3.0.7: {}
 

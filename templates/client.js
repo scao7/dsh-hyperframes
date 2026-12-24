@@ -123,8 +123,6 @@ window.__ModuleLoader__.load({ id: 'dsh-__ENGINE__', factory: require => {
             const busyRef = useRef(false), fileRef = useRef(null), latest = useRef({ project, fields, dirty });
             latest.current = { project, fields, dirty };
             const t = (zh, en) => lang === 'en' ? en : zh, activeJob = job?.state === 'running', running = busy || activeJob && job.kind !== 'prepare', jobStep = jobStepOf(job);
-// Update protection: dsh-__ENGINE__
-__stardustUpdatesGuard(React, "dsh-__ENGINE__", { dirty, busy: busy || activeJob, retainOnClose: true });
 
             const enStageByCode = {
                 init: 'Preparing environment',

@@ -461,12 +461,11 @@ test('v3 13 themes, 8 font pairings, deepened materiality, 48px header, sliding 
   assert.match(BUNDLE, /@media\s*\(prefers-reduced-motion:\s*reduce\)/)
   assert.match(BUNDLE, /@media\s*\(forced-colors:\s*active\)/)
 
-  // 5. DSH >=0.2.2-rc.3 host clearances, drag exclusions & @stardustlc/dsh-updates footer wrapper
+  // 5. DSH >=0.2.2-rc.3 host clearances and drag exclusions; no self-updater: updates come with the AutoLecture distribution
   assert.ok(BUNDLE.includes('--dsh-frame-top-clearance'), 'top clearance token present')
   assert.ok(BUNDLE.includes('--dsh-frame-leading-clearance'), 'leading clearance token present')
   assert.ok(BUNDLE.includes('data-window-drag-exclude'), 'window drag exclusion present')
-  assert.ok(BUNDLE.includes('data-plugin-update-footer'), 'plugin update footer selector/hook preserved')
-  assert.ok(BUNDLE.includes('__stardustUpdatesInlinePage'), 'build-updates.mjs wrapped W.Page successfully')
+  assert.ok(!BUNDLE.includes('__stardustUpdatesInlinePage'), 'the page is not wrapped by a self-updater')
 })
 
 test('UI v3 primitives: 48px header, sliding tabs, resizable split columns, shimmer skeleton & row hover quick actions', async () => {
