@@ -24,11 +24,11 @@
     "docs",
     "CHANGELOG.md",
     "plugin.json",
-    "assets/plugin-icon.webp",
-    "scripts/dsh-hyperframes-cli.mjs"
+    "assets/plugin-icon.webp"
   ],
   "scripts": {
     "build": "tsc -p tsconfig.json && node scripts/build-client.mjs",
+    "build:skill": "node skill-src/build.mjs",
     "typecheck": "tsc -p tsconfig.json --noEmit",
     "test": "npm run build && node --test \"test/*.test.mjs\"",
     "prepublishOnly": "npm run build"
@@ -68,6 +68,7 @@
   },
   "dependencies": {
     "fflate": "0.8.3",
+    "hyperframes": "0.10.60",
     "proper-lockfile": "4.1.2",
     "yaml": "^2.9.0"
   },

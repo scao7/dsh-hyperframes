@@ -1,0 +1,2 @@
+allowBuilds:
+  esbuild: false  # its Windows/macOS program comes in @esbuild/<platform>; the install script only checks it
