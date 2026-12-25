@@ -28,7 +28,7 @@ Hub 1.6.5 uses the target profile directory as the working directory even when i
    dsh plugin --profile web add dsh-hyperframes
    ```
 
-3. Restart DSH and check Settings → HyperFrames. Use the same `DSH_HOME`; a regular terminal's default `~/.dsh` may differ from Desktop's user directory. Compare it with `DSH Home` in the Hub report.
+3. Restart DSH and check HyperFrames in the sidebar. Use the same `DSH_HOME`; a regular terminal's default `~/.dsh` may differ from Desktop's user directory. Compare it with `DSH Home` in the Hub report.
 
 The published npm package is **`dsh-hyperframes`**; `@stardustlc/dsh-hyperframes` is not published. Installing through `dsh plugin` also registers the plugin bundle, which a plain `pnpm add` does not replace. If it still fails, include the current Hub version, full `hub.log` and the command actually executed.
 
@@ -42,7 +42,7 @@ Then restart the web service. To clean up fully, also remove the plugin entry fr
 
 ## Video workbench
 
-Open **HyperFrames** from the sidebar (or Settings → HyperFrames) in DSH Web or Desktop. The editor opens in the **OP-DSH Multi-Track Hardware Director Console** by default (with a 1-click toggle to classic **Form** mode), 13 bright themes, 8 font pairings, and a header **? Tour** coachmark guide:
+Open **HyperFrames** from the sidebar in DSH Web or Desktop. The editor opens in the **OP-DSH Multi-Track Hardware Director Console** by default (with a 1-click toggle to classic **Form** mode), 13 bright themes, 8 font pairings, and a header **? Tour** coachmark guide:
 
 1. **Direct & scrub in the console**: Click **New video** or open a project. Use the tactile right strip to edit the title, press `16:9 / 9:16 / 1:1` mechanical keys, pick a template, set a 3–30s duration, and expand **Script**; press the vermilion `▶ Play` key or drag across the Video / Caption / Pace tracks and 24-LED Render Matrix to scrub live frames and `TC` timecode in the recessed stage monitor, then save.
 2. Upload local copies of PNG/JPEG/WebP images, one MP3/WAV/M4A background audio and one muted MP4 background video. Limits: 20 MB per asset, 40 MB total. Slideshows follow upload order and need at least two seconds per image.

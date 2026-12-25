@@ -3,7 +3,7 @@ import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import { runInNewContext } from 'node:vm'
 
-test('browser bundle activates and registers native main, sidebar and retained settings', () => {
+test('browser bundle activates and registers one workbench: main and sidebar, no second copy in settings', () => {
   const pkg = JSON.parse(readFileSync(new URL('../package.json', import.meta.url),'utf8'))
   let definition, client, active='en'
   const react={createElement:(type,props,...children)=>({type,props,children}),useEffect(){}}
@@ -20,11 +20,10 @@ test('browser bundle activates and registers native main, sidebar and retained s
   const main=registrations.find(row=>row.meta.name==='main')
   const sidebar=registrations.find(row=>row.meta.name==='sidebar.panellist')
   const settings=registrations.find(row=>row.meta.name==='settings.section')
-  assert.ok(main);assert.ok(sidebar);assert.ok(settings)
+  assert.ok(main);assert.ok(sidebar);assert.equal(settings,undefined)
   assert.equal(main.meta.key,sidebar.meta.id)
   assert.equal(main.meta.inject().workbench,true)
   assert.equal(typeof main.component,'function')
-  assert.equal(typeof settings.component,'function')
   const en=sidebar.meta.label();assert.ok(en);assert.doesNotMatch(en,/[\u3400-\u9fff]/)
   active='zh';assert.ok(sidebar.meta.label())
 })

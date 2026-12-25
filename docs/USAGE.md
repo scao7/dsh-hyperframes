@@ -28,7 +28,7 @@ Hub 1.6.5 在目标 profile 目录尚未创建时仍把它用作工作目录。[
    dsh plugin --profile web add dsh-hyperframes
    ```
 
-3. 重启 DSH 后检查「设置 → HyperFrames」。命令必须使用同一个 `DSH_HOME`；普通终端默认的 `~/.dsh` 可能与 Desktop 使用的用户目录不同，可对照 Hub 报告中的 `DSH Home`。
+3. 重启 DSH 后检查左侧栏的 HyperFrames。命令必须使用同一个 `DSH_HOME`；普通终端默认的 `~/.dsh` 可能与 Desktop 使用的用户目录不同，可对照 Hub 报告中的 `DSH Home`。
 
 npm 包名是 **`dsh-hyperframes`**，`@stardustlc/dsh-hyperframes` 未发布。使用 `dsh plugin` 安装会同时登记插件 bundle，单独 `pnpm add` 不能代替这一步。若仍失败，请附上当前 Hub 版本、完整 `hub.log` 和实际执行的命令。
 
@@ -42,7 +42,7 @@ dsh plugin --profile web remove dsh-hyperframes
 
 ## 视频工作台
 
-在桌面或 Web 的左侧栏打开 **HyperFrames**（或「设置 → HyperFrames」），内置 **OP-DSH 非线性多轨实体导演台**（默认）与经典 **表单** 双模式，支持 13 套明亮风格、8 套双层字体与顶栏「? 引导」分步导览：
+在桌面或 Web 的左侧栏打开 **HyperFrames**，内置 **OP-DSH 非线性多轨实体导演台**（默认）与经典 **表单** 双模式，支持 13 套明亮风格、8 套双层字体与顶栏「? 引导」分步导览：
 
 1. **导演台起稿与分镜擦洗**：点击「新建视频」或打开工程进入导演台——右侧机械参数条直接编辑标题、切换 `16:9 / 9:16 / 1:1` 画幅、选择模板、拖动 3–30 秒滑杆并展开「分镜脚本」；点击底部朱红 `▶ 播放` 键或指针拖动 `画面轨 / 字幕轨 / 节奏轨` 与 24-LED 矩阵，在上方暗色监看屏实时核对时间码（`TC`）与镜头节奏，确认后保存工程（也可一键切到「表单」模式编辑）。
 2. 上传 PNG/JPEG/WebP、一个背景音频（MP3/WAV/M4A）、一个静音背景视频（MP4）的副本。每个文件最多 20 MB、总计 40 MB；轮播按上传顺序，每张至少两秒。

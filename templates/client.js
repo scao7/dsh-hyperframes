@@ -571,7 +571,6 @@ h('div', { className: 'w-toolbar' }, h(W.Button, { variant: 'primary', icon: 'fo
         function apply(ctx) { let locale; try {
             locale = ctx.get?.('locale') || ctx.locale;
         }
-        catch { } W.register(ctx,{id:'dsh-'+engine+'.workbench',label:()=>title,icon:engine==='hyperframes'?'layers':'play',component:Workbench,inject:()=>({locale}),order:engine==='hyperframes'?65:66});
-ctx.slots.inject('settings.section', () => ctx.slots.register({ name: 'settings.section', id: 'dsh-__ENGINE__', order: engine === 'hyperframes' ? 62 : 63, label: () => title, inject: () => ({ locale }) }, Workbench)); }
+        catch { } W.register(ctx,{id:'dsh-'+engine+'.workbench',label:()=>title,icon:engine==='hyperframes'?'layers':'play',component:Workbench,inject:()=>({locale}),order:engine==='hyperframes'?65:66}); }
         return { inject: ['slots', 'locale'], apply };
     } });
