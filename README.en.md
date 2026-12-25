@@ -2,6 +2,8 @@
 
 # HyperFrames
 
+> **The AutoLecture build has no console**: no HyperFrames page in the sidebar, only the skill and the `hyperframes_*` tools, which the agent uses in a conversation; what follows about the workbench describes the original. The interface source stays in the repository so upstream updates merge.
+
 > **Animate HTML elements with GSAP and turn the result into a video.**
 
 Start with a HyperFrames template in DeepSeek Harness. Arrange images, text and audio on the timeline, check the timing in Studio and render an MP4 locally. Keep the editable project for the next revision. Requires DSH `>=0.2.2-rc.1`.

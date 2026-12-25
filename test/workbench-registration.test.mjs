@@ -3,6 +3,11 @@ import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import { runInNewContext } from 'node:vm'
 
+test('no console in DSH: the package declares no browser entry and does not ship one', () => {
+  const pkg = JSON.parse(readFileSync(new URL('../package.json', import.meta.url),'utf8'))
+  assert.equal(pkg.dsh.client,undefined);assert.equal(pkg.exports['./client'],undefined);assert.ok(pkg.files.includes('!lib/client.js'))
+})
+
 test('browser bundle activates and registers one workbench: main and sidebar, no second copy in settings', () => {
   const pkg = JSON.parse(readFileSync(new URL('../package.json', import.meta.url),'utf8'))
   let definition, client, active='en'

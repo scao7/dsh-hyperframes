@@ -2,6 +2,8 @@
 
 # HyperFrames
 
+> **AutoLecture 版没有控制台**：侧栏里没有 HyperFrames 的页面，只留技能和 `hyperframes_*` 工具，由 agent 在对话里用；下文讲工作台的部分是原版的。界面的源码留着，方便合并上游更新。
+
 > **用熟悉的 HTML 和 GSAP 给页面元素做动画，再把它们导出为视频。**
 
 在 DeepSeek Harness 中选一个 HyperFrames 模板，将图片、文字和音频排进时间轴。打开 Studio 检查各段的节奏，在本机渲染 MP4，并保留工程供下次修改。需要 DSH `>=0.2.2-rc.1`。

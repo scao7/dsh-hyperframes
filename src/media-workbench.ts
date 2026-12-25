@@ -641,7 +641,7 @@ export function installMediaWorkbench(ctx: any, engine: MediaEngine): MediaWorkb
         output: {
           schema: { type: 'object', additionalProperties: true },
           render(_args: unknown, value: any) {
-            const lines = [engine === 'hyperframes' ? 'HyperFrames 视频工作台' : 'Remotion 视频工作台']
+            const lines = [engine === 'hyperframes' ? 'HyperFrames' : 'Remotion']
             if (Array.isArray(value.projects)) {
               lines.push('已保存工程：' + value.projects.length)
               for (const project of value.projects) lines.push('- ' + project.title + '（版本 ' + project.revision + '；项目编号：' + project.id + '）')
