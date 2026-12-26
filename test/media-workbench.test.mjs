@@ -22,6 +22,8 @@ test('official host output contract permits both media tools and keeps uninstall
   }
   installMediaWorkbench(ctx, 'hyperframes')
   assert.deepEqual(registered.map(t => t.name), ['hyperframes_project', 'hyperframes_render'])
+  const bare = (o, at) => Object.entries(o.properties ?? {}).flatMap(([k, v]) => [...(v.description ? [] : [at + '.' + k]), ...bare(v, at + '.' + k)])
+  assert.deepEqual(registered.flatMap(t => bare(t.parameters, t.name)), [], 'every argument says what it is')
   assert.equal(carriers.length, 3)
   assert.match(registered[0].output.render({}, { projects: [], environment: { ready: false } })[0].text, /显式准备/)
   for (const fn of cleanup) fn()
