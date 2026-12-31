@@ -9,6 +9,8 @@ description: Read first to make, edit, animate or render any video with HyperFra
 
 **The video file:** `make_code_video` on the project's `index.html`, never `render`: the work keeps what the file was made from.
 
+**Checking and looking:** `make_code_video` and `check_sound`, never the CLI's `check`, `snapshot` and `audio`: the app's sandbox lets no command open a browser (`spawn EPERM`). Without `out`, `make_code_video` is the whole `check`, its craft warnings included, and shows six moments; with `at` it is `snapshot`: up to 24 seconds in one picture, a vertical film at phone width. So the review set (`references/review.md`) is one call: each scene at its start + 0.3 s and its middle, and 0.2 s before and after every cut.
+
 # HyperFrames
 
 HyperFrames renders HTML to video by seeking a paused timeline frame by frame, so every render is identical. Use it unless another framework or a plain browser recording is asked for.
