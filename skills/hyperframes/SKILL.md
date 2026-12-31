@@ -12,7 +12,7 @@ user-invocable: false
 
 **Checking and looking:** `make_code_video` and `check_sound`, never the CLI's `check`, `snapshot` and `audio`: the app's sandbox lets no command open a browser (`spawn EPERM`). Without `out`, `make_code_video` is the whole `check`, its craft warnings included, and shows six moments; with `at` it is `snapshot`: up to 24 seconds in one picture, a vertical film at phone width. So the review set (`references/review.md`) is one call: each scene at its start + 0.3 s and its middle, and 0.2 s before and after every cut.
 
-**The look is not in here.** HyperFrames gives no style. A way of drawing is a craft (手艺): its numbers, its brushes, a sheet of what it looks like. Before the LOOK line of a film drawn in code, read the skill `craft` and take the one that suits; story, spec and review stay here.
+**One way among several.** This is the default way of making a drawn film. The skill `film-flow` says which way a film takes and what every film must do. A craft (手艺) taken for a film is another whole way and decides for that film; use this one for what it leaves open. HyperFrames gives no style of its own: with no craft, settle the look in the LOOK line.
 
 # HyperFrames
 
