@@ -19,9 +19,13 @@ const line = (start, now = null) => ({ start, now }); // the one line that start
 const words = (from, now) => ({ from, now }); // these words, once in the file (a pattern: what it finds), now these
 export const RULES = {
   "SKILL.md": [
+    // 用户不知道 HyperFrames：照他想要什么来认，不照名字；菜单里不列，由助手自己用
+    line("description: Read first to make", "description: Any film or clip that is drawn rather than filmed, free, whether or not the user names a tool. Explainers and how something works, charts and numbers, titles and moving type, launch films, music videos, illustrated characters and short stories, 3D objects, vertical clips, captions and overlays. Read it before you draw, animate or change one. Holds the render contract, the work loop and what each kind of film needs.\nuser-invocable: false"),
     line("**Running the CLI:**", "**Running the CLI:** every `npx hyperframes <command>` here means `node \"<SKILL>/scripts/hf.mjs\" <command>` run in the project, where `<SKILL>` is this skill's folder."),
     line("**Usage note:**", "**From AutoLecture, not from HyperFrames:** pictures `make_image`, footage `make_video`, voice, music and sound effects `make_sound`, the words of a recording `breakdown_transcribe`, publishing `publish`."
-      + "\n\n**The video file:** `make_code_video` on the project's `index.html`, never `render`: the work keeps what the file was made from."),
+      + "\n\n**The video file:** `make_code_video` on the project's `index.html`, never `render`: the work keeps what the file was made from."
+      + "\n\n**Checking and looking:** `make_code_video` and `check_sound`, never the CLI's `check`, `snapshot` and `audio`: the app's sandbox lets no command open a browser (`spawn EPERM`). Without `out`, `make_code_video` is the whole `check`, its craft warnings included, and shows six moments; with `at` it is `snapshot`: up to 24 seconds in one picture, a vertical film at phone width. So the review set (`references/review.md`) is one call: each scene at its start + 0.3 s and its middle, and 0.2 s before and after every cut."
+      + "\n\n**One way among several.** This is the default way of making a drawn film. The skill `film-flow` says which way a film takes and what every film must do. A craft (手艺) taken for a film is another whole way and decides for that film; use this one for what it leaves open. HyperFrames gives no style of its own: with no craft, settle the look in the LOOK line."),
     words(" by seeking a paused timeline frame by frame, so every render is identical; the person edits the same files in the Studio preview.", " by seeking a paused timeline frame by frame, so every render is identical."),
     words(/ Run the CLI as `npx hyperframes <command>` .*/, ""),
     words(" A new project: `npx hyperframes init <dir> --skip-skills --skill=hyperframes`.", ""),
