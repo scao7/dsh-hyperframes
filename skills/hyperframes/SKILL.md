@@ -1,6 +1,7 @@
 ---
 name: hyperframes
-description: Read first to make, edit, animate or render any video with HyperFrames (HTML rendered to video), including launch films, explainers, music videos, charts, maps, vertical clips, title cards, captions and overlays. Holds the render contract, the work loop and what each kind of video needs.
+description: Any film or clip that is drawn rather than filmed, free, whether or not the user names a tool. Explainers and how something works, charts and numbers, titles and moving type, launch films, music videos, illustrated characters and short stories, 3D objects, vertical clips, captions and overlays. Read it before you draw, animate or change one. Holds the render contract, the work loop and what each kind of film needs.
+user-invocable: false
 ---
 
 **Running the CLI:** every `npx hyperframes <command>` here means `node "<SKILL>/scripts/hf.mjs" <command>` run in the project, where `<SKILL>` is this skill's folder.
